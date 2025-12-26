@@ -1,0 +1,26 @@
+/* Universal selector */ 
+* { 
+    margin: 0; 
+    padding: 0; 
+} 
+ 
+/* Tag selector */ 
+p { 
+    font-size: 18px; 
+} 
+ 
+/* ID selector */ 
+#title { 
+    color: blue; 
+    text-align: center; 
+} 
+ 
+/* Class selector */ 
+.info { 
+    color: green; 
+} 
+ 
+/* Nested selector */ 
+.container p { 
+    color: purple; 
+}

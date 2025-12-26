@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Online Course Management</title>
+  <style>
+  body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f8fb; /* soft light background */
+}
+
+header {
+  background-color: #1f3c88; /* deep blue */
+  color: #ffffff;
+  text-align: center;
+  padding: 18px 0;
+}
+
+nav {
+  display: flex;
+  background: #3baea0; /* teal */
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 14px 20px;
+  flex: 1;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background: #2f8f83; /* darker teal */
+}
+
+section {
+  max-width: 850px;
+  margin: 25px auto;
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  border-bottom: 2px solid #3baea0;
+  padding-bottom: 8px;
+  margin-bottom: 18px;
+  color: #1f3c88;
+}
+
+label {
+  color: #333;
+  font-weight: bold;
+}
+
+input, textarea, select {
+  padding: 10px;
+  border: 1px solid #cfd8dc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #ff6f61; /* coral */
+  border: none;
+  color: #ffffff;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #e85c50;
+}
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Online Course Management</h1>
+</header>
+
+<nav>
+  <a onclick="showSection('educator')">Educator Portal</a>
+  <a onclick="showSection('student')">Student Portal</a>
+</nav>
+
+<section id="educator" style="display: block;">
+  <h2>Educator Portal</h2>
+  <p>Use this portal to create and manage your courses.</p>
+
+  <form>
+    <label for="courseName">Course Name</label>
+    <input id="courseName" type="text" placeholder="Enter course title" />
+
+    <label for="courseDesc">Course Description</label>
+    <textarea id="courseDesc" rows="3" placeholder="Enter description"></textarea>
+
+    <button type="button">Create Course</button>
+  </form>
+</section>
+
+<section id="student" style="display: none;">
+  <h2>Student Portal</h2>
+  <p>Enroll in courses and access materials here.</p>
+
+  <form>
+    <label for="enrollCourse">Select Course to Enroll</label>
+    <select id="enrollCourse">
+      <option value="">--No courses available yet--</option>
+    </select>
+    <button type="button">Enroll</button>
+  </form>
+</section>
+
+<script>
+  function showSection(id) {
+    document.getElementById('educator').style.display = 'none';
+    document.getElementById('student').style.display = 'none';
+    document.getElementById(id).style.display = 'block';
+  }
+</script>
+
+</body>
+</html>
